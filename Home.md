@@ -19,3 +19,14 @@ longmath.vec_sub(vector1, vector2)
 longmath.vec_multiply(vector1, vector2)
 
 longmath.vec_divide(vector1, vector2)
+
+
+### Angles are used here as normal angles in lua
+
+longmath.ang_add(angle1, angle2)
+
+longmath.ang_sub(angle1, angle2)
+
+longmath.ang_multiply(angle1, angle2)
+
+longmath.ang_divide(angle1, angle2)
